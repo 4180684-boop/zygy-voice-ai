@@ -17,11 +17,11 @@ services:
       - key: TTS_MODEL
         value: "gemini-3.8-flash-tts"
       - key: EXTENSIONS
-        value: "[{\"p\":\"1\",\"m\":\"2\",\"g\":\"שלום אני זיגי שאל אותי כל דבר ובסיום הקש סולמית\",\"x\":\"מומחה לכל נושא\"}]"
+        value: "[{\"p\":\"1\",\"m\":\"2\",\"g\":\"שלום אני זיגי שאל אותי כל דבר ובסיום הקש סולמית\",\"x\":\"\"}]"
       - key: MAX_WORDS
-        value: "300"
+        value: "253"
       - key: EXTRA_INSTRUCTION
-        value: "תפרט כל תשובה"
+        value: ""
       - key: GEMINI_API_KEYS
         sync: false
       - key: GEMINI_TTS_KEYS
